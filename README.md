@@ -9,6 +9,9 @@ Mission scripts by **MASTER246C**. The Overthrow modules come from the August 30
 | [Virtual Garage](Overthrow/VirtualGarage/) | Store and retrieve vehicles, manage RP groups and shared garages, and return idle vehicles to storage. Includes boat and dock support. |
 | [Overthrow Performance](Overthrow/scripts/M246_Performance/) | Show server and headless client FPS, averages, AI counts and uptime on the map. Also transfers eligible AI groups to HC1. |
 | [Generic Performance Monitor](Generic/) | Display server and HC1 stats without the Overthrow AI manager. Choose this for monitoring alone. |
+| [Required Mods](Overthrow/scripts/M246_RequiredMods/) | Optional player-side check for the four ComHub requirements. Missing mods end the local mission. |
+| [Overthrow Fixes](Overthrow/scripts/M246_OverthrowFixes/) | Headless client notification guard and optional MARTA map-symbol helper. |
+| [CE source archive](Overthrow/archive/CE-v2.7.0.0/) | Five inactive addon edits with upstream credit, license and review notes. Keep these outside the mission. |
 
 These are mission scripts. Install one performance monitor at a time. The garage can be installed separately.
 
